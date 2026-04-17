@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>System Alert</title>
+<style>
+body {
+  background: black;
+  color: lime;
+  font-family: monospace;
+  text-align: center;
+  padding-top: 100px;
+}
+</style>
+</head>
+<body>
+
+<h1>⚠️ SYSTEM ALERT ⚠️</h1>
+<p>Accessing account...</p>
+<p id="text"></p>
+
+<script>
+let msg = "Just kidding 😄 Your account is safe!";
+let i = 0;
+
+function type() {
+  if (i < msg.length) {
+    document.getElementById("text").innerHTML += msg.charAt(i);
+    i++;
+    setTimeout(type, 50);
+  }
+}
+type();
+</script>
+
+</body>
+</html>
